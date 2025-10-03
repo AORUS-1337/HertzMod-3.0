@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "hertzmod",
+	"version": "${version}",
+	"name": "HertzMod",
+	"description": "qwq",
+	"authors": [
+		"fatality1337"
+	],
+	"contact": {
+		"homepage": "https://fatality.win/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/hertzmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.fatality.hertzmod.mN"
+		],
+		"client": [
+			"dev.fatality.hertzmod.cA"
+		]
+	},
+	"mixins": [
+		"hertzmod.mixins.json",
+		{
+			"config": "hertzmod.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": "<=0.17.2",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}

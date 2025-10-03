@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "hertzmod:block/raw_hertz_awa_block"
+  }
+}

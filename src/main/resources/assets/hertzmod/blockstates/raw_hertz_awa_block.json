@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "hertzmod:block/raw_hertz_awa_block"
+    }
+  }
+}
