@@ -16,10 +16,10 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"dev.fatality.hertzmod.mN"
+			"dev.hertzmod.mA"
 		],
 		"client": [
-			"dev.fatality.hertzmod.cA"
+			"dev.hertzmod.client.HertzmodClient"
 		]
 	},
 	"mixins": [
@@ -32,7 +32,7 @@
 	"depends": {
 		"fabricloader": "<=0.17.2",
 		"minecraft": "~1.21.1",
-		"java": ">=21",
+		"java": "<=21",
 		"fabric-api": "*"
 	},
 	"suggests": {

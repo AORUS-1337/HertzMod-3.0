@@ -1,4 +1,4 @@
-package dev.fatality.hertzmod;
+package dev.hertzmod;
 
 import net.fabricmc.api.ClientModInitializer;
 

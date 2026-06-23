@@ -1,4 +1,4 @@
-package dev.fatality.hertzmod.mixin;
+package dev.hertzmod.mixin;
 
 import net.minecraft.server.MinecraftServer;
 import org.spongepowered.asm.mixin.Mixin;

@@ -1,6 +1,6 @@
 {
 	"required": true,
-	"package": "dev.fatality.hertzmod.mixin.client",
+	"package": "dev.hertzmod.mixin.client",
 	"compatibilityLevel": "JAVA_21",
 	"client": [
 		"ExampleClientMixin"

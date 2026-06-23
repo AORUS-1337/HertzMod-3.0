@@ -1,6 +1,6 @@
 {
 	"required": true,
-	"package": "dev.fatality.hertzmod.mixin",
+	"package": "dev.hertzmod.mixin",
 	"compatibilityLevel": "JAVA_21",
 	"mixins": [
 		"ExampleMixin"

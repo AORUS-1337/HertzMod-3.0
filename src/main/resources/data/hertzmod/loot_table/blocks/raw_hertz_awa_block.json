@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "hertzmod:raw_hertz_awa_block"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "hertzmod:blocks/raw_hertz_awa_block"
+}
